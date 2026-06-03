@@ -1,0 +1,7 @@
+{
+    "host": "169.254.1.177",
+    "port": 5000,
+    "data_mode": 0,
+    "rate": "4800 SPS",
+    "motor_speed": 1.0
+}
